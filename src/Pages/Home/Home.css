@@ -1,0 +1,29 @@
+.home-container {
+  text-align: center;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 48px 24px;
+}
+
+.home-container h1 {
+  font-size: 36px;
+  color: var(--heading);
+  margin-bottom: 12px;
+}
+
+.home-container p {
+  max-width: 540px;
+  margin: 0 auto 24px;
+  color: var(--muted);
+}
+
+.home-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: var(--accent);
+  color: #0f172a;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 8px;
+}

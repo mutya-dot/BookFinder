@@ -1,0 +1,23 @@
+.about-container {
+  max-width: 720px;
+  margin: 0 auto;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 36px 28px;
+}
+
+.about-container h1 {
+  font-size: 32px;
+  color: var(--heading);
+  margin-bottom: 16px;
+}
+
+.about-container p {
+  color: var(--text);
+  margin-bottom: 14px;
+}
+
+.about-container p:last-child {
+  margin-bottom: 0;
+}
